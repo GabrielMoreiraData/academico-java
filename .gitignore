@@ -1,0 +1,16 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+
+# Build
+out/
+build/
+target/
+bin/
+*.class
+*.jar
+
+# Sistema
+.DS_Store
+Thumbs.db

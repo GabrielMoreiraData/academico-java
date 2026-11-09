@@ -1,0 +1,5 @@
+ver em indice pares, impares, somar todos.
+como chamar metodo, quanto tem return, quanto tem sout.
+
+
+quando usar length  (Feito)
